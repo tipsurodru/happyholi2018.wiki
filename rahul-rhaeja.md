@@ -1,1 +1,1 @@
-Welcome to the [happygoli2018](https://tempail.com/en/mail_5242152/) wiki!
+Welcome to the [happygoli2018](//tempail.com/en/mail_5242152/) wiki!
